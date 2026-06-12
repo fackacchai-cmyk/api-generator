@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const BACKEND_URL = "http://localhost:5000";
+const BACKEND_URL = "https://api-generator-xt1a.onrender.com";
 
 // ─── Color Tokens ───────────────────────────────
 // Deep navy bg, electric indigo accent, slate text
